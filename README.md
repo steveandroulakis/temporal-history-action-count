@@ -47,6 +47,13 @@ uv run temporal-billable workflow_history.json
 # With debug output
 uv run temporal-billable workflow_history.json --debug
 ```
+```bash
+# With retry count included 
+uv run temporal-billable -r workflow_history.json
+
+# With debug output
+uv run temporal-billable -r workflow_history.json --debug
+```
 
 ### Example Output
 
